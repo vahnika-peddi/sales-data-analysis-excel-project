@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project analyzes sales data using Microsoft Excel to generate business insights through pivot tables and charts
+This project involves analyzing retail sales data using microsoft excel.it focuses on summarizing data through pivot tables and creating charts to track sales trends and metrices.
 
 
 ## Tools Used
